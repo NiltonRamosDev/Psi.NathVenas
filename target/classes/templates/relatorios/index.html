@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatorios</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div th:replace="~{fragments/header :: header}"></div>
+
+<div class="container mt-4">
+    <h2 class="mb-4">Relatorios</h2>
+    <div class="row g-3">
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Agendamentos</h5>
+                    <p class="card-text">Status, periodo e psicologo.</p>
+                    <a th:href="@{/relatorios/agendamentos}" class="btn btn-primary">Abrir</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Sessoes</h5>
+                    <p class="card-text">Pagas, pendentes e periodo.</p>
+                    <a th:href="@{/relatorios/sessoes}" class="btn btn-primary">Abrir</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Financeiro</h5>
+                    <p class="card-text">Resumo de receita e pendencias.</p>
+                    <a th:href="@{/relatorios/financeiro}" class="btn btn-primary">Abrir</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Pacientes Ativos</h5>
+                    <p class="card-text">Frequencia e ultima sessao.</p>
+                    <a th:href="@{/relatorios/pacientes-ativos}" class="btn btn-primary">Abrir</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Produtividade</h5>
+                    <p class="card-text">Indicadores por psicologo.</p>
+                    <a th:href="@{/relatorios/produtividade-psicologos}" class="btn btn-primary">Abrir</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Tempo Medio</h5>
+                    <p class="card-text">Entre agendamento e sessao.</p>
+                    <a th:href="@{/relatorios/tempo-medio}" class="btn btn-primary">Abrir</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Top Pacientes</h5>
+                    <p class="card-text">Ranking por frequencia.</p>
+                    <a th:href="@{/relatorios/top-pacientes}" class="btn btn-primary">Abrir</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
