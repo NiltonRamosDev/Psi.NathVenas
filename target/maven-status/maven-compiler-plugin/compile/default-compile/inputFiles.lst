@@ -5,6 +5,7 @@ C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicolo
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\config\SecurityConfig.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\config\SecurityDataInitializer.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\config\WebConfig.java
+C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\AdminConfiguracaoController.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\AdminUserController.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\AgendamentoController.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\AuthController.java
@@ -23,7 +24,9 @@ C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicolo
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\dto\RelatorioTempoMedioPsicologoDTO.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\dto\RelatorioTopPacienteDTO.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\dto\SessaoResponseDTO.java
+C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\dto\WhatsAppConfigForm.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\model\Agendamento.java
+C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\model\AppSetting.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\model\AppUser.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\model\BaseEntity.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\model\Paciente.java
@@ -31,14 +34,18 @@ C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicolo
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\model\Role.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\model\Sessao.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\repository\AgendamentoRepository.java
+C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\repository\AppSettingRepository.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\repository\PacienteRepository.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\repository\PsicologoRepository.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\repository\RoleRepository.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\repository\SessaoRepository.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\repository\UserRepository.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\service\AgendamentoService.java
+C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\service\AppSettingService.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\service\DatabaseUserDetailsService.java
+C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\service\FileStorageService.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\service\PacienteService.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\service\PsicologoService.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\service\RelatorioService.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\service\SessaoService.java
+C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\service\WhatsAppService.java

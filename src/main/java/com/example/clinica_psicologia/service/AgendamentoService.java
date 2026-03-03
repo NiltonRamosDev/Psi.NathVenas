@@ -93,19 +93,20 @@ public class AgendamentoService {
         agendamentoRepository.deleteById(id);
     }
     
-    public void atualizarStatus(Long id, StatusAgendamento status) {
+    public Agendamento atualizarStatus(Long id, StatusAgendamento status) {
         Optional<Agendamento> agendamento = agendamentoRepository.findById(id);
         if (agendamento.isPresent()) {
             agendamento.get().setStatus(status);
-            agendamentoRepository.save(agendamento.get());
+            return agendamentoRepository.save(agendamento.get());
         }
+        throw new RuntimeException("Agendamento nao encontrado.");
     }
     
-    public void cancelar(Long id) {
-        atualizarStatus(id, StatusAgendamento.CANCELADO);
+    public Agendamento cancelar(Long id) {
+        return atualizarStatus(id, StatusAgendamento.CANCELADO);
     }
     
-    public void confirmar(Long id) {
-        atualizarStatus(id, StatusAgendamento.CONFIRMADO);
+    public Agendamento confirmar(Long id) {
+        return atualizarStatus(id, StatusAgendamento.CONFIRMADO);
     }
 }

@@ -157,12 +157,41 @@ O projeto está configurado para usar H2 Database em memória. Os dados são per
 ## 📝 Próximos Passos
 
 - [ ] Adicionar autenticação e autorização (Spring Security), Ok
-- [ ] Implementar relatórios
+- [ ] Implementar relatórios, Ok
 - [ ] Adicionar API REST para integração com frontend Vue.js
 - [ ] Implementar testes unitários e de integração
 - [ ] Adicionar validações mais robustas
 - [ ] Implementar paginação nas listagens
 - [ ] Adicionar exportação de dados (PDF, Excel)
+
+## Security Checklist (producao)
+
+### Fase 1 (essencial)
+- [x] Login com Spring Security ativo
+- [x] Autorizacao por perfil (ADMIN/USER) nas rotas administrativas
+- [x] Senhas armazenadas com hash BCrypt (sem senha em texto puro)
+- [x] Credenciais em variaveis de ambiente no deploy
+- [x] Banco PostgreSQL em producao
+- [ ] Nao exibir segredos em logs (senha, token, JDBC completo)
+- [ ] Garantir HTTPS em todos os acessos de producao
+
+### Fase 2 (hardening)
+- [ ] CSRF habilitado e validado nos formularios
+- [ ] Logout via POST
+- [ ] Cookies de sessao com HttpOnly e Secure em producao
+- [ ] Validacao de entrada em DTO/Form com Bean Validation
+- [ ] Evitar th:utext; preferir th:text nas views Thymeleaf
+- [ ] Headers de seguranca (X-Content-Type-Options, X-Frame-Options, Referrer-Policy)
+- [ ] Politica de Content-Security-Policy (CSP)
+- [ ] Controle de tentativas de login (rate limit / lock temporario)
+
+### Fase 3 (operacao e governanca)
+- [ ] Backups periodicos do PostgreSQL
+- [ ] Teste de restore de backup (nao apenas backup)
+- [ ] Rotacao de segredos (DB password, chaves)
+- [ ] Dependencias monitoradas e atualizadas (alerts de vulnerabilidade)
+- [ ] Auditoria minima de acoes criticas (login, alteracao de usuario/perfil)
+- [ ] Definir politica de retencao e privacidade de dados (LGPD, se aplicavel)
 
 ## 🎓 Aprendizado
 
