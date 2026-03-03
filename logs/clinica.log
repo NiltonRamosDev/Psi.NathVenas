@@ -893,3 +893,44 @@ Identify and stop the process that's listening on port 8080 or configure this ap
 2026-03-02T22:40:15.057-03:00  INFO 11288 --- [clinica-psicologia] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2026-03-02T22:40:15.058-03:00  INFO 11288 --- [clinica-psicologia] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
 2026-03-02T22:40:15.066-03:00  INFO 11288 --- [clinica-psicologia] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-03-02T22:40:24.863-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] c.e.c.ClinicaPsicologiaApplication       : Starting ClinicaPsicologiaApplication using Java 21.0.7 with PID 15796 (C:\laragon\www\Java\clinica-psicologia\target\classes started by jnilt in C:\laragon\www\Java\clinica-psicologia)
+2026-03-02T22:40:24.870-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] c.e.c.ClinicaPsicologiaApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-03-02T22:40:24.956-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-02T22:40:24.968-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-02T22:40:25.902-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-02T22:40:25.982-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 70 ms. Found 7 JPA repository interfaces.
+2026-03-02T22:40:26.647-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-03-02T22:40:26.663-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-03-02T22:40:26.665-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-03-02T22:40:26.710-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1741 ms
+2026-03-02T22:40:26.888-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-02T22:40:26.955-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-03-02T22:40:27.553-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-02T22:40:27.596-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-02T22:40:27.744-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@627c90ee
+2026-03-02T22:40:27.746-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-02T22:40:27.785-03:00  WARN 15796 --- [clinica-psicologia] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-02T22:40:27.813-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/clinica_psicologia]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 14.17
+	Default catalog/schema: clinica_psicologia/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-02T22:40:29.411-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-02T22:40:29.521-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-02T22:40:29.618-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-02T22:40:31.425-03:00  WARN 15796 --- [clinica-psicologia] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-02T22:40:31.520-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name databaseUserDetailsService
+2026-03-02T22:40:31.725-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page template: index
+2026-03-02T22:40:31.865-03:00  WARN 15796 --- [clinica-psicologia] [restartedMain] o.s.w.s.resource.ResourceHandlerUtils    : Appended trailing slash to static resource location: file:///C:/laragon/www/Java/clinica-psicologia/uploads/
+2026-03-02T22:40:32.122-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-03-02T22:40:32.128-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] c.e.c.ClinicaPsicologiaApplication       : Started ClinicaPsicologiaApplication in 7.965 seconds (process running for 8.51)
+2026-03-02T22:40:40.005-03:00  INFO 15796 --- [clinica-psicologia] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-02T22:40:40.005-03:00  INFO 15796 --- [clinica-psicologia] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-02T22:40:40.007-03:00  INFO 15796 --- [clinica-psicologia] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
