@@ -37,7 +37,7 @@ public class Psicologo extends BaseEntity {
     @Column(nullable = false)
     private String email;
     
-    @NotBlank(message = "Telefone é obrigatório")
+    @NotBlank(message = "Celular é obrigatório")
     private String telefone;
     
     @NotBlank(message = "Especialização é obrigatória")

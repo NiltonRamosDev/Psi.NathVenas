@@ -5,12 +5,14 @@ import com.example.clinica_psicologia.repository.PacienteRepository;
 import com.example.clinica_psicologia.repository.PsicologoRepository;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.CommandLineRunner;
+import org.springframework.context.annotation.Profile;
 import org.springframework.stereotype.Component;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 @Component
+@Profile("!prod")
 public class DataLoader implements CommandLineRunner {
     
     @Autowired
@@ -51,7 +53,7 @@ public class DataLoader implements CommandLineRunner {
         psicologo1.setNome("Dra. Nathalia Venas");
         psicologo1.setCrp("06/765732");
         psicologo1.setEmail("nathalia.venas@hotmail.com");
-        psicologo1.setTelefone("(71) 98765-4322");
+        psicologo1.setTelefone("(71) 99901-5982");
         psicologo1.setEspecializacao("Psicologia Clínica");
         psicologo1.setAtivo(true);
         psicologo1 = psicologoRepository.save(psicologo1);        
