@@ -41,3 +41,6 @@
 2026-03-03T21:20:19.083-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
 2026-03-03T21:20:19.096-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] c.e.c.ClinicaPsicologiaApplication       : Started ClinicaPsicologiaApplication in 2.397 seconds (process running for 81595.478)
 2026-03-03T21:20:19.136-03:00  INFO 15796 --- [clinica-psicologia] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-03-03T21:59:55.726-03:00  INFO 15796 --- [clinica-psicologia] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-03T21:59:55.733-03:00  INFO 15796 --- [clinica-psicologia] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-03-03T21:59:55.736-03:00  INFO 15796 --- [clinica-psicologia] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms

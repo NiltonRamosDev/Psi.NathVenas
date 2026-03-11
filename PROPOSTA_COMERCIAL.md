@@ -6,18 +6,18 @@ Disponibilizar o sistema de gestao da clinica no modelo SaaS, com suporte, manut
 ## 2. Planos Mensais
 
 | Item | Start | Clinica | Pro |
-|---|---:|---:|---:|
-| Indicado para | 1 psicologo | 2 a 5 psicologos | 6 a 15 psicologos |
-| Mensalidade | **R$ 397** | **R$ 990** | **R$ 2.190** |
-| Usuarios inclusos | 2 | 8 | 25 |
-| Agendamentos/mes | 300 | 2.000 | 8.000 |
-| Suporte | Comercial (8x5) | Comercial prioritario | Prioritario + plantao reduzido |
-| SLA 1a resposta | ate 8h uteis | ate 4h uteis | ate 2h uteis |
-| Backup | Diario | Diario + retencao maior | Diario + politica avancada |
-| Relatorios | Padrao | Padrao + filtros avancados | Completo + exportacoes |
-| Ambiente | Compartilhado | Compartilhado premium | Dedicado logico |
-| Apoio LGPD | Basico | Intermediario | Avancado |
-| Excedente por usuario | R$ 35/mes | R$ 30/mes | R$ 25/mes |
+|------|-------|---------|-----|
+| Indicado para         | 1 psicologo | 2 a 5 psicologos | 6 a 15 psicologos |
+| Mensalidade           | **R$ 397** | **R$ 990** | **R$ 2.190** |
+| Usuarios inclusos     | 2 | 8 | 25 |
+| Agendamentos/mes      | 300 | 2.000 | 8.000 |
+| Suporte               | Comercial (8x5) | Comercial prioritario | Prioritario + plantao reduzido |
+| SLA 1a resposta       | ate 8h uteis | ate 4h uteis | ate 2h uteis |
+| Backup                | Diario | Diario + retencao maior | Diario + politica avancada |
+| Relatorios            | Padrao | Padrao + filtros avancados | Completo + exportacoes |
+| Ambiente              | Compartilhado | Compartilhado premium | Dedicado logico |
+| Apoio LGPD            | Basico    | Intermediario | Avancado |
+| Excedente por usuario | R$ 35/mes | R$ 30/mes     | R$ 25/mes |
 
 ## 3. Implantacao (Taxa Unica)
 
