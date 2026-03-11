@@ -13,11 +13,11 @@
 <div class="container mt-4">
     <div class="d-flex justify-content-between align-items-center mb-3">
         <h2>Relatorio de Agendamentos</h2>
-        <a th:href="@{/relatorios/agendamentos(formato='csv',dataInicio=${dataInicio},dataFim=${dataFim},status=${status},psicologoId=${psicologoId})}"
+        <a th:href="@{//agendamentos(formato='csv',dataInicio=${dataInicio},dataFim=${dataFim},status=${status},psicologoId=${psicologoId})}"
            class="btn btn-outline-success">Exportar CSV</a>
     </div>
 
-    <form method="get" th:action="@{/relatorios/agendamentos}" class="row g-3 mb-4">
+    <form method="get" th:action="@{//agendamentos}" class="row g-3 mb-4">
         <div class="col-md-3">
             <label class="form-label">Data Inicio</label>
             <input type="date" name="dataInicio" class="form-control" th:value="${dataInicio}">
@@ -42,7 +42,7 @@
         </div>
         <div class="col-12">
             <button class="btn btn-primary" type="submit">Filtrar</button>
-            <a th:href="@{/relatorios/agendamentos}" class="btn btn-secondary">Limpar</a>
+            <a th:href="@{//agendamentos}" class="btn btn-secondary">Limpar</a>
         </div>
     </form>
 
