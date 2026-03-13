@@ -66,6 +66,7 @@ public class DataLoader implements CommandLineRunner {
         paciente1.setTelefone("(71) 91234-5678");
         paciente1.setDataNascimento(LocalDate.of(1990, 5, 15));
         paciente1.setEndereco("Rua das Flores, 123 - Salvador/BA");
+        paciente1.setFotoUrl("/images/default-patient-photo.png");
         paciente1 = pacienteRepository.save(paciente1);
         
         /*Paciente paciente2 = new Paciente();

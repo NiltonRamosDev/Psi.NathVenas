@@ -16,7 +16,7 @@ body {
 }
 
 .navbar-brand img {
-    height: 40px !important; /* Força a altura do logo, ignorando outros estilos */
+    height: 50px !important; /* Força a altura do logo, ignorando outros estilos */
     width: auto;
 }
 
