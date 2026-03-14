@@ -40,7 +40,7 @@
             <table class="table table-striped table-hover">
                 <thead>
                     <tr>
-                        <th>ID</th>
+                        <!-- <th>ID</th> -->
                         <th>Foto</th>
                         <th>Nome</th>
                         <th>CRP</th>
@@ -53,7 +53,7 @@
                 </thead>
                 <tbody>
                     <tr th:each="psicologo : ${psicologos}">
-                        <td th:text="${psicologo.id}"></td>
+                        <!-- <td th:text="${psicologo.id}"></td> -->
                         <td>
                             <img th:if="${psicologo.fotoUrl != null}" th:src="${psicologo.fotoUrl}" alt="Foto" style="width:30px; height:40px; object-fit:cover; border-radius:3px;">
                             <span th:unless="${psicologo.fotoUrl != null}">-</span>
