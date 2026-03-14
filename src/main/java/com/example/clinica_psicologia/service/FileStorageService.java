@@ -50,6 +50,24 @@ public class FileStorageService {
         }
     }
 
+    public String storePsicologoPhoto(MultipartFile file) {
+        validatePhoto(file);
+        String fileName = UUID.randomUUID() + ".jpg";
+
+        Path basePath = Paths.get(uploadBaseDir).toAbsolutePath().normalize();
+        Path psicologoDir = basePath.resolve("psicologos");
+
+        try {
+            Files.createDirectories(psicologoDir);
+            Path target = psicologoDir.resolve(fileName);
+            BufferedImage processed = processTo3x4(file);
+            writeJpeg(processed, target);
+            return "/uploads/psicologos/" + fileName;
+        } catch (IOException ex) {
+            throw new RuntimeException("Erro ao salvar foto do psicologo.", ex);
+        }
+    }
+
     public void validatePhoto(MultipartFile file) {
         if (file == null || file.isEmpty()) {
             return;

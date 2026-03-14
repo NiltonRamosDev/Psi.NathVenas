@@ -52,6 +52,9 @@ public class Psicologo extends BaseEntity {
     
     @Column(name = "ativo")
     private Boolean ativo = true;
+
+    @Column(name = "foto_url", length = 500)
+    private String fotoUrl;
     
     // RELACIONAMENTOS COM @JsonIgnore (ESSENCIAL!)
     @OneToMany(mappedBy = "psicologo", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)

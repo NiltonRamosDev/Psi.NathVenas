@@ -41,6 +41,7 @@
                 <thead>
                     <tr>
                         <th>ID</th>
+                        <th>Foto</th>
                         <th>Nome</th>
                         <th>CRP</th>
                         <th>Email</th>
@@ -53,6 +54,10 @@
                 <tbody>
                     <tr th:each="psicologo : ${psicologos}">
                         <td th:text="${psicologo.id}"></td>
+                        <td>
+                            <img th:if="${psicologo.fotoUrl != null}" th:src="${psicologo.fotoUrl}" alt="Foto" style="width:30px; height:40px; object-fit:cover; border-radius:3px;">
+                            <span th:unless="${psicologo.fotoUrl != null}">-</span>
+                        </td>
                         <td th:text="${psicologo.nome}"></td>
                         <td th:text="${psicologo.crp}"></td>
                         <td th:text="${psicologo.email}"></td>
@@ -79,7 +84,7 @@
                         </td>
                     </tr>
                     <tr th:if="${#lists.isEmpty(psicologos)}">
-                        <td colspan="8" class="text-center">Nenhum psicólogo encontrado</td>
+                        <td colspan="9" class="text-center">Nenhum psicólogo encontrado</td>
                     </tr>
                 </tbody>
             </table>
