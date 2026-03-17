@@ -55,8 +55,7 @@
                     <tr th:each="psicologo : ${psicologos}">
                         <td th:text="${psicologo.id}"></td>
                         <td>
-                            <img th:if="${psicologo.fotoUrl != null}" th:src="${psicologo.fotoUrl}" alt="Foto" style="width:30px; height:40px; object-fit:cover; border-radius:3px;">
-                            <span th:unless="${psicologo.fotoUrl != null}">-</span>
+                            <img th:src="${psicologo.fotoUrl != null ? psicologo.fotoUrl : '/images/default-patient-photo.png'}" alt="Foto" style="width:30px; height:40px; object-fit:cover; border-radius:3px;">
                         </td>
                         <td th:text="${psicologo.nome}"></td>
                         <td th:text="${psicologo.crp}"></td>

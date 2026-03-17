@@ -64,8 +64,8 @@
                     <label for="foto" class="form-label">Foto do Psicólogo</label>
                     <input type="file" class="form-control" id="foto" name="foto" accept="image/png,image/jpeg,image/webp">
                     <div class="form-text">A imagem sera padronizada em formato 3x4 (300x400).</div>
-                    <div th:if="${psicologo.fotoUrl != null}" class="mt-2">
-                        <img th:src="${psicologo.fotoUrl}" alt="Foto do psicólogo" style="width: 90px; height: 120px; object-fit: cover; border-radius: 6px;">
+                    <div class="mt-2">
+                        <img th:src="${psicologo.fotoUrl != null ? psicologo.fotoUrl : '/images/default-patient-photo.png'}" alt="Foto do psicólogo" style="width: 90px; height: 120px; object-fit: cover; border-radius: 6px;">
                     </div>
                 </div>
             </div>
