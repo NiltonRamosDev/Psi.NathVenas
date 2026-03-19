@@ -1,0 +1,2 @@
+ALTER TABLE psicologos
+ADD COLUMN IF NOT EXISTS foto_url VARCHAR(500);
