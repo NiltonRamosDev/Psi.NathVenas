@@ -38,7 +38,7 @@ public class DataLoader implements CommandLineRunner {
         psicologo1.setTelefone("(71) 99901-5982");
         psicologo1.setEspecializacao("Psicologia Clínica");
         psicologo1.setAtivo(true);
-        psicologo1.setFotoUrl("/images/default-patient-photo.png");
+        psicologo1.setFotoUrl("/images/PsiNathVenas.png");
         psicologo1 = psicologoRepository.save(psicologo1);        
         
         // Criar Pacientes
