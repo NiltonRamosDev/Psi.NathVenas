@@ -19,7 +19,7 @@
                         <a class="nav-link" th:href="@{/pacientes}">Pacientes</a>
                     </li>
                     <!-- O item só será renderizado se o usuário tiver o perfil ADMIN -->
-                    <li class="nav-item" sec:authorize="hasRole('ADMIN')">
+                    <li class="nav-item" th:if="${isAdmin}">
                         <a class="nav-link" th:href="@{/psicologos}">
                             <i class="bi bi-person-badge"></i> Psicólogos
                         </a>

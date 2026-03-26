@@ -20,12 +20,13 @@ Disponibilizar o sistema de gestao da clinica no modelo SaaS, com suporte, manut
 | Excedente por usuario | R$ 35/mes | R$ 30/mes     | R$ 25/mes |
 
 ## 3. Implantacao (Taxa Unica)
-
-| Pacote | Valor |
-|---|---:|
-| Implantacao Start | **R$ 3.500** |
-| Implantacao Clinica | **R$ 6.900** |
-| Implantacao Pro | **R$ 11.900** |
+|-------------------------------------|
+| Pacote              | Valor         |
+|---------------------|---------------|
+| Implantacao Start   | **R$ 3.500**  |
+| Implantacao Clinica | **R$ 6.900**  |
+| Implantacao Pro     | **R$ 11.900** |
+|-------------------------------------|
 
 ### Inclui
 - Setup inicial e publicacao em ambiente produtivo.

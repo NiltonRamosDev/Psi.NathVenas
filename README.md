@@ -7,7 +7,7 @@ Sistema completo desenvolvido em **Java Spring Boot** para gerenciamento de uma 
 - **Java 21**
 - **Spring Boot 4.0.1**
 - **Spring Data JPA** (ORM)
-- **H2 Database** (banco em memória para desenvolvimento)
+- **PostgreSQL** (banco de dados relacional)
 - **Thymeleaf** (templates HTML)
 - **Bootstrap 5** (UI)
 - **Lombok** (redução de boilerplate)
