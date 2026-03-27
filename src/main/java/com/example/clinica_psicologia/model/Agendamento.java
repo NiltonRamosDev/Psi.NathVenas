@@ -39,7 +39,7 @@ public class Agendamento extends BaseEntity {
     private LocalDateTime dataHora;
     
     @Column(name = "duracao_minutos")
-    private Integer duracaoMinutos = 50;
+    private Integer duracaoMinutos = 30;
     
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)

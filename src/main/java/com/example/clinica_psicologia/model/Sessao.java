@@ -44,7 +44,7 @@ public class Sessao extends BaseEntity {
     private LocalDateTime dataHora;
     
     @Column(name = "duracao_minutos")
-    private Integer duracaoMinutos = 50;
+    private Integer duracaoMinutos = 30;
     
     @Column(columnDefinition = "TEXT")
     private String anamnese;
