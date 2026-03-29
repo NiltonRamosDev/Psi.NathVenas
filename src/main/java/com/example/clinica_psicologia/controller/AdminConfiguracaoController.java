@@ -46,7 +46,7 @@ public class AdminConfiguracaoController {
 
         appSettingService.setWhatsappSendOnConfirmEnabled(form.isEnviarAoConfirmar());
         appSettingService.setWhatsappConfirmationTemplate(form.getTemplateMensagem());
-        redirectAttributes.addFlashAttribute("mensagem", "Configuracoes salvas com sucesso.");
+        redirectAttributes.addFlashAttribute("mensagem", "Configurações salvas com sucesso.");
         return "redirect:/admin/configuracoes";
     }
 }
