@@ -32,7 +32,7 @@
         </div>
 
         <div class="mb-3">
-            <label for="templateMensagem" class="form-label">Mensagem padrão de confirmação</label>
+            <label for="templateMensagem" class="form-label">Mensagem padrão de confirmação:</label>
             <textarea id="templateMensagem" class="form-control" rows="5" th:field="*{templateMensagem}" required></textarea>
             <div th:if="${#fields.hasErrors('templateMensagem')}" th:errors="*{templateMensagem}" class="text-danger"></div>
         </div>
