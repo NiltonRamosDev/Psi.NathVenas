@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Relatorio Top Pacientes</title>
+    <title>Relatório Top Pacientes</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" th:href="@{/css/style.css}">
 </head>
@@ -12,7 +12,7 @@
 
 <div class="container mt-4">
     <div class="d-flex justify-content-between align-items-center mb-3">
-        <h2>Top Pacientes por Frequencia</h2>
+        <h2>Top Pacientes por Frequência</h2>
         <a th:href="@{/relatorios/top-pacientes(formato='csv',dataInicio=${dataInicio},dataFim=${dataFim},limite=${limite})}"
            class="btn btn-outline-success">Exportar CSV</a>
     </div>
@@ -42,10 +42,10 @@
             <tr>
                 <th>Paciente</th>
                 <th>CPF</th>
-                <th>Qtd Sessoes</th>
+                <th>Qtd Sessões</th>
                 <th>Qtd Pagas</th>
                 <th>Total Pago</th>
-                <th>Ultima Sessao</th>
+                <th>Última Sessão</th>
             </tr>
             </thead>
             <tbody>
