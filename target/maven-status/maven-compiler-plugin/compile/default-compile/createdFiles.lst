@@ -48,6 +48,7 @@ com\example\clinica_psicologia\model\Psicologo.class
 com\example\clinica_psicologia\config\WebConfig.class
 com\example\clinica_psicologia\dto\RelatorioTopPacienteDTO.class
 com\example\clinica_psicologia\dto\WhatsAppConfigForm.class
+com\example\clinica_psicologia\controller\GlobalControllerAdvice.class
 com\example\clinica_psicologia\controller\PsicologoController.class
 com\example\clinica_psicologia\model\Agendamento$StatusAgendamento.class
 com\example\clinica_psicologia\repository\PacienteRepository.class

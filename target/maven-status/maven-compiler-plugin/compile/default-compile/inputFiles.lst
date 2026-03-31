@@ -9,6 +9,7 @@ C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicolo
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\AdminUserController.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\AgendamentoController.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\AuthController.java
+C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\GlobalControllerAdvice.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\H2ConsoleController.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\HomeController.java
 C:\laragon\www\Java\clinica-psicologia\src\main\java\com\example\clinica_psicologia\controller\PacienteController.java
