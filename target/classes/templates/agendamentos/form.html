@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
@@ -43,8 +43,9 @@
                 <div class="col-md-6 mb-3">
                     <label for="psicologo" class="form-label">Psicólogo *</label>
                     <select class="form-select" id="psicologo" th:field="*{psicologo}" required>
-                        <option value="">Selecione um psicólogo</option>
+                        <option value="" th:if="${#authorization.expression('hasRole(''ADMIN'')')}">Selecione um psicólogo</option>
                         <option th:each="psicologo : ${psicologos}" 
+                                th:if="${#authorization.expression('hasRole(''ADMIN'')') or psicologo.email == #authentication.name}"
                                 th:value="${psicologo.id}" 
                                 th:text="${psicologo.nome + ' - CRP: ' + psicologo.crp}">
                         </option>
