@@ -4,7 +4,6 @@ import com.example.clinica_psicologia.model.Psicologo;
 import com.example.clinica_psicologia.service.FileStorageService;
 import com.example.clinica_psicologia.service.PsicologoService;
 import jakarta.validation.Valid;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.validation.BindingResult;
