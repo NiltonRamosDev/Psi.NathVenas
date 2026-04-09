@@ -16,7 +16,6 @@ public class SecurityConfig {
                 .authorizeHttpRequests(authorize -> authorize
                         .requestMatchers("/css/**", "/js/**", "/images/**").permitAll()
                         .requestMatchers("/login", "/esqueci-senha", "/error").permitAll()
-                        .requestMatchers("/h2-console/**").permitAll()
                         .requestMatchers("/relatorios/**").hasAnyRole("ADMIN", "USER")
                         .requestMatchers("/admin/**").hasRole("ADMIN")
                         .requestMatchers("/psicologos/**").hasRole("ADMIN")
@@ -31,9 +30,7 @@ public class SecurityConfig {
                         .logoutUrl("/logout")
                         .logoutSuccessUrl("/login?logout")
                         .permitAll()
-                )
-                .headers(headers -> headers.frameOptions(frame -> frame.sameOrigin()))
-                .csrf(csrf -> csrf.ignoringRequestMatchers("/h2-console/**", "/login", "/esqueci-senha"));
+                );
 
         return http.build();
     }
