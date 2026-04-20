@@ -50,7 +50,7 @@
         <table class="table table-striped table-hover">
             <thead>
             <tr>
-                <th>ID</th>
+                <!-- <th>ID</th> -->
                 <th>Paciente</th>
                 <th>Psicólogo</th>
                 <th>Data/Hora</th>
@@ -60,7 +60,7 @@
             </thead>
             <tbody>
             <tr th:each="item : ${resultados}">
-                <td th:text="${item.id}"></td>
+                <!-- <td th:text="${item.id}"></td> -->
                 <td th:text="${item.paciente != null ? item.paciente.nome : '-'}"></td>
                 <td th:text="${item.psicologo != null ? item.psicologo.nome : '-'}"></td>
                 <td th:text="${item.dataHora != null ? #temporals.format(item.dataHora, 'dd/MM/yyyy HH:mm') : '-'}"></td>
