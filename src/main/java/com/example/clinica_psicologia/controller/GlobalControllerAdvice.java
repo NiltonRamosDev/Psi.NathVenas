@@ -19,7 +19,7 @@ public class GlobalControllerAdvice {
                     // Remove "Dr.", "Dra.", "Dr" ou "Dra" (case insensitive) seguidos de espaço no início da string
                     return nome.replaceFirst("(?i)^(Dr\\.?|Dra\\.?)\\s+", "");
                 })
-                .orElse("Nathalia Venas"); // Fallback caso o ID 1 não exista
+                .orElse("Sistema de Gestão"); // Fallback caso o ID 1 não exista
     }
 
     @ModelAttribute("isAdmin")
