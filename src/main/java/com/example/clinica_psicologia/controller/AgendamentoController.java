@@ -57,9 +57,10 @@ public class AgendamentoController {
                         @RequestParam(required = false) @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate dataFim) {
         List<Agendamento> agendamentos;
 
-        if (dataInicio != null && dataFim != null) {
+        if (dataInicio != null) {
+            LocalDate dataFinalEfetiva = (dataFim != null) ? dataFim : dataInicio;
             LocalDateTime inicio = dataInicio.atStartOfDay();
-            LocalDateTime fim = dataFim.atTime(LocalTime.MAX);
+            LocalDateTime fim = dataFinalEfetiva.atTime(LocalTime.MAX);
             agendamentos = agendamentoService.buscarPorPeriodo(inicio, fim);
         } else {
             agendamentos = agendamentoService.listarTodos();

@@ -45,13 +45,16 @@ public class SessaoController {
                          @RequestParam(required = false) @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate dataInicio,
                          @RequestParam(required = false) @DateTimeFormat(iso = DateTimeFormat.ISO.DATE) LocalDate dataFim) {
         List<Sessao> sessoes;
-        if (dataInicio != null && dataFim != null) {
+
+        if (dataInicio != null) {
+            LocalDate dataFinalEfetiva = (dataFim != null) ? dataFim : dataInicio;
             LocalDateTime inicio = dataInicio.atStartOfDay();
-            LocalDateTime fim = dataFim.atTime(LocalTime.MAX);
+            LocalDateTime fim = dataFinalEfetiva.atTime(LocalTime.MAX);
             sessoes = sessaoService.buscarPorPeriodo(inicio, fim);
         } else {
             sessoes = sessaoService.listarTodos();
         }
+
         model.addAttribute("sessoes", sessoes != null ? sessoes : List.of());
         model.addAttribute("dataInicio", dataInicio);
         model.addAttribute("dataFim", dataFim);

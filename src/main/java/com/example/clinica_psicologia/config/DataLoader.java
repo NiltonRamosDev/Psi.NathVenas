@@ -53,7 +53,7 @@ public class DataLoader implements CommandLineRunner {
         paciente1 = pacienteRepository.save(paciente1);
             
         System.out.println("✅ Dados de exemplo criados com sucesso!");
-        System.out.println("   - 2 Psicólogos");
-        System.out.println("   - 2 Pacientes");
+        System.out.println("   - 1 Psicólogo");
+        System.out.println("   - 1 Paciente");
     }
 }

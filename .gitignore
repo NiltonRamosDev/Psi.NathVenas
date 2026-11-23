@@ -31,3 +31,9 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Arquivos locais e dados da aplicacao
+/logs/
+/uploads/
+/application.properties
+/application-prod.properties
