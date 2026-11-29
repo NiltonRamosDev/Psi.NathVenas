@@ -1,0 +1,89 @@
+<aside class="app-sidebar"
+       th:fragment="sidebar">
+
+    <div class="sidebar-brand">
+        <a th:href="@{/}"
+           class="text-decoration-none">
+
+            <i class="bi bi-heart-pulse"></i>
+
+            <span th:text="${nomeClinica}">
+                Clínica de Psicologia
+            </span>
+        </a>
+    </div>
+
+    <nav class="sidebar-nav">
+
+        <div class="sidebar-section-title">
+            Menu principal
+        </div>
+
+        <a th:href="@{/}"
+           class="sidebar-link">
+            <i class="bi bi-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a th:href="@{/pacientes}"
+           class="sidebar-link">
+            <i class="bi bi-people"></i>
+            <span>Pacientes</span>
+        </a>
+
+        <a th:if="${isAdmin}"
+           th:href="@{/psicologos}"
+           class="sidebar-link">
+            <i class="bi bi-person-badge"></i>
+            <span>Psicólogos</span>
+        </a>
+
+        <a th:href="@{/agendamentos}"
+           class="sidebar-link">
+            <i class="bi bi-calendar3"></i>
+            <span>Agendamentos</span>
+        </a>
+
+        <a th:href="@{/sessoes}"
+           class="sidebar-link">
+            <i class="bi bi-journal-text"></i>
+            <span>Sessões</span>
+        </a>
+
+        <a th:href="@{/relatorios}"
+           class="sidebar-link">
+            <i class="bi bi-bar-chart"></i>
+            <span>Relatórios</span>
+        </a>
+
+        <a th:if="${isAdmin}"
+           th:href="@{/admin}"
+           class="sidebar-link">
+            <i class="bi bi-shield-lock"></i>
+            <span>Admin</span>
+        </a>
+
+        <a th:href="@{/configuracoes}"
+           class="sidebar-link">
+            <i class="bi bi-gear"></i>
+            <span>Configurações</span>
+        </a>
+
+    </nav>
+
+    <div class="sidebar-footer">
+
+        <form th:action="@{/logout}"
+              method="post">
+
+            <button type="submit"
+                    class="sidebar-link sidebar-button text-danger">
+
+                <i class="bi bi-box-arrow-right"></i>
+                <span>Sair</span>
+            </button>
+        </form>
+
+    </div>
+
+</aside>

@@ -12,7 +12,8 @@ import java.time.LocalDateTime;
 import java.util.List;
 
 @Repository
-public interface SessaoRepository extends JpaRepository<Sessao, Long> {
+public interface SessaoRepository
+        extends JpaRepository<Sessao, Long> {
     
     // Buscar sessões de um paciente
     List<Sessao> findByPaciente(Paciente paciente);

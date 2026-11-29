@@ -1,8 +1,9 @@
 package com.example.clinica_psicologia.service;
 
+import com.example.clinica_psicologia.model.Paciente;
+import com.example.clinica_psicologia.model.Psicologo;
 import com.example.clinica_psicologia.model.Sessao;
 import com.example.clinica_psicologia.repository.SessaoRepository;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -13,15 +14,20 @@ import java.util.Optional;
 @Service
 @Transactional
 public class SessaoService {
-    
-    @Autowired
-    private SessaoRepository sessaoRepository;
-    
-    @Autowired
-    private PacienteService pacienteService;
-    
-    @Autowired
-    private PsicologoService psicologoService;
+
+    private final SessaoRepository sessaoRepository;
+    private final PacienteService pacienteService;
+    private final PsicologoService psicologoService;
+
+    public SessaoService(
+            SessaoRepository sessaoRepository,
+            PacienteService pacienteService,
+            PsicologoService psicologoService) {
+
+        this.sessaoRepository = sessaoRepository;
+        this.pacienteService = pacienteService;
+        this.psicologoService = psicologoService;
+    }
     
     public List<Sessao> listarTodos() {
         return sessaoRepository.findAllWithRelations();
@@ -30,15 +36,23 @@ public class SessaoService {
     public Optional<Sessao> buscarPorId(Long id) {
         return sessaoRepository.findById(id);
     }
-    
+
     public List<Sessao> buscarPorPaciente(Long pacienteId) {
-        Optional<com.example.clinica_psicologia.model.Paciente> paciente = pacienteService.buscarPorId(pacienteId);
-        return paciente.map(sessaoRepository::findByPaciente).orElse(List.of());
+        Optional<Paciente> paciente =
+                pacienteService.buscarPorId(pacienteId);
+
+        return paciente
+                .map(sessaoRepository::findByPaciente)
+                .orElse(List.of());
     }
-    
+
     public List<Sessao> buscarPorPsicologo(Long psicologoId) {
-        Optional<com.example.clinica_psicologia.model.Psicologo> psicologo = psicologoService.buscarPorId(psicologoId);
-        return psicologo.map(sessaoRepository::findByPsicologo).orElse(List.of());
+        Optional<Psicologo> psicologo =
+                psicologoService.buscarPorId(psicologoId);
+
+        return psicologo
+                .map(sessaoRepository::findByPsicologo)
+                .orElse(List.of());
     }
     
     public List<Sessao> buscarPorPeriodo(LocalDateTime inicio, LocalDateTime fim) {
@@ -79,4 +93,9 @@ public class SessaoService {
         Double receita = sessaoRepository.calcularReceitaPorPeriodo(inicio, fim);
         return receita != null ? receita : 0.0;
     }
+
+    public long contarTodos() {
+        return sessaoRepository.count();
+    }
+
 }

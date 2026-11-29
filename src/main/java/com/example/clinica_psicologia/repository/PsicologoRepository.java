@@ -10,18 +10,27 @@ import java.util.List;
 import java.util.Optional;
 
 @Repository
-public interface PsicologoRepository extends JpaRepository<Psicologo, Long> {
-    
+public interface PsicologoRepository
+        extends JpaRepository<Psicologo, Long> {
+
     // Buscar por CRP
     Optional<Psicologo> findByCrp(String crp);
-    
-    // Buscar por nome (contém)
+
+    // Buscar por nome
     List<Psicologo> findByNomeContainingIgnoreCase(String nome);
-    
-    // Buscar apenas ativos
+
+    // Buscar apenas psicólogos ativos
     List<Psicologo> findByAtivoTrue();
-    
-    // Busca customizada
-    @Query("SELECT p FROM Psicologo p WHERE p.nome LIKE %:termo% OR p.crp LIKE %:termo%")
+
+    // Contar apenas psicólogos ativos
+    long countByAtivoTrue();
+
+    // Busca por nome ou CRP
+    @Query("""
+           SELECT p
+           FROM Psicologo p
+           WHERE LOWER(p.nome) LIKE LOWER(CONCAT('%', :termo, '%'))
+              OR p.crp LIKE CONCAT('%', :termo, '%')
+           """)
     List<Psicologo> buscarPorTermo(@Param("termo") String termo);
 }

@@ -5,7 +5,7 @@ import com.example.clinica_psicologia.model.Agendamento.StatusAgendamento;
 import com.example.clinica_psicologia.model.Paciente;
 import com.example.clinica_psicologia.model.Psicologo;
 import com.example.clinica_psicologia.repository.AgendamentoRepository;
-import org.springframework.beans.factory.annotation.Autowired;
+
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -16,15 +16,21 @@ import java.util.Optional;
 @Service
 @Transactional
 public class AgendamentoService {
-    
-    @Autowired
-    private AgendamentoRepository agendamentoRepository;
-    
-    @Autowired
-    private PacienteService pacienteService;
-    
-    @Autowired
-    private PsicologoService psicologoService;
+
+    private final AgendamentoRepository agendamentoRepository;
+    private final PacienteService pacienteService;
+    private final PsicologoService psicologoService;
+
+    public AgendamentoService(
+            AgendamentoRepository agendamentoRepository,
+            PacienteService pacienteService,
+            PsicologoService psicologoService) {
+
+        this.agendamentoRepository = agendamentoRepository;
+        this.pacienteService = pacienteService;
+        this.psicologoService = psicologoService;
+    }
+
     
     public List<Agendamento> listarTodos() {
         return agendamentoRepository.findAllWithRelations();
@@ -109,4 +115,16 @@ public class AgendamentoService {
     public Agendamento confirmar(Long id) {
         return atualizarStatus(id, StatusAgendamento.CONFIRMADO);
     }
+
+    public long contarTodos() {
+        return agendamentoRepository.count();
+    }
+
+    public List<Agendamento> buscarProximos() {
+        LocalDateTime agora = LocalDateTime.now();
+        LocalDateTime limite = agora.plusDays(30);
+
+        return buscarPorPeriodo(agora, limite);
+    }
+
 }

@@ -10,18 +10,21 @@ import java.util.List;
 import java.util.Optional;
 
 @Repository
-public interface PacienteRepository extends JpaRepository<Paciente, Long> {
-    
-    // Buscar por CPF
+public interface PacienteRepository
+        extends JpaRepository<Paciente, Long> {
+
     Optional<Paciente> findByCpf(String cpf);
-    
-    // Buscar por nome (contém)
+
     List<Paciente> findByNomeContainingIgnoreCase(String nome);
-    
-    // Buscar por email
+
     Optional<Paciente> findByEmail(String email);
-    
-    // Busca customizada com query
-    @Query("SELECT p FROM Paciente p WHERE p.nome LIKE %:termo% OR p.cpf LIKE %:termo% OR p.email LIKE %:termo%")
+
+    @Query("""
+           SELECT p
+           FROM Paciente p
+           WHERE LOWER(p.nome) LIKE LOWER(CONCAT('%', :termo, '%'))
+              OR p.cpf LIKE CONCAT('%', :termo, '%')
+              OR LOWER(p.email) LIKE LOWER(CONCAT('%', :termo, '%'))
+           """)
     List<Paciente> buscarPorTermo(@Param("termo") String termo);
 }
