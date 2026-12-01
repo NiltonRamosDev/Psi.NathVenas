@@ -12,6 +12,8 @@ public class AppSettingService {
 
     public static final String KEY_WHATSAPP_TEMPLATE = "whatsapp.confirmation.template";
     public static final String KEY_WHATSAPP_SEND_ON_CONFIRM = "whatsapp.send.on.confirm";
+    public static final String KEY_CLINIC_NAME = "clinic.name";
+    public static final String KEY_CLINIC_LOGO_URL = "clinic.logo.url";
 
     private final AppSettingRepository appSettingRepository;
 
@@ -59,5 +61,20 @@ public class AppSettingService {
     public void setWhatsappConfirmationTemplate(String template) {
         setValue(KEY_WHATSAPP_TEMPLATE, template);
     }
-}
 
+    public String getNomeClinica() {
+        return getValue(KEY_CLINIC_NAME, "Clínica de Psicologia");
+    }
+
+    public void setNomeClinica(String nomeClinica) {
+        setValue(KEY_CLINIC_NAME, nomeClinica);
+    }
+
+    public String getLogoClinica() {
+        return getValue(KEY_CLINIC_LOGO_URL, "/images/logo_psinathvenas.png");
+    }
+
+    public void setLogoClinica(String logoClinica) {
+        setValue(KEY_CLINIC_LOGO_URL, logoClinica);
+    }
+}

@@ -26,6 +26,8 @@ public class AdminConfiguracaoController {
     public String formulario(Model model) {
         if (!model.containsAttribute("form")) {
             WhatsAppConfigForm form = new WhatsAppConfigForm();
+            form.setNomeClinica(appSettingService.getNomeClinica());
+            form.setLogoClinica(appSettingService.getLogoClinica());
             form.setEnviarAoConfirmar(appSettingService.isWhatsappSendOnConfirmEnabled());
             form.setTemplateMensagem(appSettingService.getWhatsappConfirmationTemplate());
             model.addAttribute("form", form);
@@ -44,10 +46,11 @@ public class AdminConfiguracaoController {
             return "redirect:/admin/configuracoes";
         }
 
+        appSettingService.setNomeClinica(form.getNomeClinica().trim());
+        appSettingService.setLogoClinica(form.getLogoClinica().trim());
         appSettingService.setWhatsappSendOnConfirmEnabled(form.isEnviarAoConfirmar());
         appSettingService.setWhatsappConfirmationTemplate(form.getTemplateMensagem());
         redirectAttributes.addFlashAttribute("mensagem", "Configurações salvas com sucesso.");
         return "redirect:/admin/configuracoes";
     }
 }
-

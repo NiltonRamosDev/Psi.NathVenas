@@ -1,23 +1,22 @@
 <aside class="app-sidebar"
+       id="appSidebar"
        th:fragment="sidebar">
 
     <div class="sidebar-brand">
         <a th:href="@{/}"
            class="text-decoration-none">
-
-            <i class="bi bi-heart-pulse"></i>
-
-            <span th:text="${nomeClinica}">
-                Clínica de Psicologia
-            </span>
+            <img th:src="${logoClinica}"
+                 src="/images/logo_psinathvenas.png"
+                 alt="Logo da clínica"
+                 class="sidebar-logo">
         </a>
     </div>
 
-    <nav class="sidebar-nav">
+    <nav class="sidebar-nav" aria-label="Menu principal">
 
-        <div class="sidebar-section-title">
+        <!-- <div class="sidebar-section-title">
             Menu principal
-        </div>
+        </div> -->
 
         <a th:href="@{/}"
            class="sidebar-link">
@@ -57,13 +56,14 @@
         </a>
 
         <a th:if="${isAdmin}"
-           th:href="@{/admin}"
+           th:href="@{/admin/users}"
            class="sidebar-link">
             <i class="bi bi-shield-lock"></i>
             <span>Admin</span>
         </a>
 
-        <a th:href="@{/configuracoes}"
+        <a th:if="${isAdmin}"
+           th:href="@{/admin/configuracoes}"
            class="sidebar-link">
             <i class="bi bi-gear"></i>
             <span>Configurações</span>
@@ -72,18 +72,19 @@
     </nav>
 
     <div class="sidebar-footer">
-
         <form th:action="@{/logout}"
               method="post">
 
+            <input type="hidden"
+                   th:name="${_csrf.parameterName}"
+                   th:value="${_csrf.token}">
+
             <button type="submit"
                     class="sidebar-link sidebar-button text-danger">
-
                 <i class="bi bi-box-arrow-right"></i>
                 <span>Sair</span>
             </button>
         </form>
-
     </div>
 
 </aside>

@@ -1,6 +1,6 @@
 package com.example.clinica_psicologia.controller;
 
-import com.example.clinica_psicologia.service.PsicologoService;
+import com.example.clinica_psicologia.service.AppSettingService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.ControllerAdvice;
 import org.springframework.web.bind.annotation.ModelAttribute;
@@ -9,17 +9,16 @@ import org.springframework.web.bind.annotation.ModelAttribute;
 public class GlobalControllerAdvice {
 
     @Autowired
-    private PsicologoService psicologoService;
+    private AppSettingService appSettingService;
 
     @ModelAttribute("nomeClinica")
     public String getNomeClinica() {
-        return psicologoService.buscarPorId(1L)
-                .map(psicologo -> {
-                    String nome = psicologo.getNome();
-                    // Remove "Dr.", "Dra.", "Dr" ou "Dra" (case insensitive) seguidos de espaço no início da string
-                    return nome.replaceFirst("(?i)^(Dr\\.?|Dra\\.?)\\s+", "");
-                })
-                .orElse("Sistema de Gestão"); // Fallback caso o ID 1 não exista
+        return appSettingService.getNomeClinica();
+    }
+
+    @ModelAttribute("logoClinica")
+    public String getLogoClinica() {
+        return appSettingService.getLogoClinica();
     }
 
     @ModelAttribute("isAdmin")
